@@ -1,5 +1,32 @@
+questions = [
+    {
+        "category": "Computer", 
+        "difficulty": "Easy",
+        "question": "What does CPU stand for?",
+        "options": [
+            "Central Processing Unit",
+            "Computer Persona Unit",
+            "Central Program Utility",
+            "Control Processing User"
+        ],
+        "answer": 1
+    },
+    {
+        "category": "Science",
+        "difficulty": "Easy",
+        "question": "Which planet is known as the Red Planet?",
+        "options": [
+            "Venus",
+            "Jupiter",
+            "Mars",
+            "Mercury"
+        ],
+        "answer": 3
+    }
+]
+
 def show_menu():
-    print("\n" + "=" * 35) 
+    print("=" * 35)
     print("1. Strat Quiz")
     print("2. Exit")
     print("=" * 35)
